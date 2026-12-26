@@ -5,14 +5,14 @@ This component implements the algorithmic definition and micro-scale detail blue
 ## 📊 Visual Output
 
 The script renders a high-magnification engineering layout detailing the local focal coordinates:
-* **Focal Cavity Geometry (1:1 Zoom Scale):** Maps the strict sub-millimeter profile near the origin (\(X \in [-0.5, 1.5]\) mm) to isolate the behavior of the manufacturing boundary.
-* **Local Dimensioning Indicators:** Displays precision checks including the localized capillary orifice diameter (\(\varnothing\) 0.431 mm), the quantum inflection circle width (\(\varnothing\) 5.13 mm), and the specialized longitudinal micro-abrasion layer depth (\(\Delta X\) Local: 0.17 mm).
+* **Focal Cavity Geometry (1:1 Zoom Scale):** Maps the strict sub-millimeter profile near the origin ($X \in$ [-0.5, 1.5] mm) to isolate the behavior of the manufacturing boundary.
+* **Local Dimensioning Indicators:** Displays precision checks including the localized capillary orifice diameter ($\varnothing$ 0.431 mm), the quantum inflection circle width ($\varnothing$ 5.13 mm), and the specialized longitudinal micro-abrasion layer depth ($\Delta X$ Local: 0.17 mm).
 
 ## 🛠️ Technical Details & Specifications
 
 * **Mathematical Foundations:** Evaluates highly localized envelope functions derived from the variational profile:
-  \[r_{\text{transverse}} = \sqrt{a^{4/3} \cdot x^{2/3} - x^2}\]
-  using 500 sample points focused strictly on the boundary cusp to calculate the localized attack cone angle (\(85.87^\circ\)) with extreme mathematical accuracy.
+  $\[r_{\text{transverse}} = \sqrt{a^{4/3} \cdot x^{2/3} - x^2}\]$
+  using 500 sample points focused strictly on the boundary cusp to calculate the localized attack cone angle $\(85.87^\circ\)$ with extreme mathematical accuracy.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Employs precise text placement tags (`va='center'`, `ha='left'`) alongside distinct geometric shapes (such as the geodesic green star marker) to safeguard workshop clarity during precision manufacturing.
 
